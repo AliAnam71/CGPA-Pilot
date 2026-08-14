@@ -1,0 +1,6 @@
+{
+  "name": "CGPA Pilot",
+  "description": "AI-powered adaptive study dashboard for university students that dynamically optimizes weekly schedules based on academic pressure, CT scores, and deadlines.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
